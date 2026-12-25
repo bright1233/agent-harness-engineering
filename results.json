@@ -1,0 +1,55 @@
+{
+  "retry_policies": {
+    "A 无重试": {
+      "success_rate": 0.169,
+      "model_steps_mean": 5.97,
+      "error_tokens_mean": 0,
+      "dupes_per_run": 0
+    },
+    "B 错误全给模型": {
+      "success_rate": 1,
+      "model_steps_mean": 14.11,
+      "error_tokens_mean": 634,
+      "dupes_per_run": 0
+    },
+    "C harness重试基础设施错误": {
+      "success_rate": 1.0,
+      "model_steps_mean": 12.85,
+      "error_tokens_mean": 256,
+      "dupes_per_run": 0.167
+    },
+    "D C+幂等键": {
+      "success_rate": 1.0,
+      "model_steps_mean": 12.86,
+      "error_tokens_mean": 260,
+      "dupes_per_run": 0
+    }
+  },
+  "compaction_trigger": {
+    "trigger_0.5": {
+      "compactions": 4,
+      "billed_input_tokens": 2174750,
+      "facts_lost_expected": 4.52
+    },
+    "trigger_0.7": {
+      "compactions": 2,
+      "billed_input_tokens": 2999250,
+      "facts_lost_expected": 3.18
+    },
+    "trigger_0.8": {
+      "compactions": 2,
+      "billed_input_tokens": 3134250,
+      "facts_lost_expected": 3.52
+    },
+    "trigger_0.9": {
+      "compactions": 2,
+      "billed_input_tokens": 3485250,
+      "facts_lost_expected": 3.86
+    },
+    "trigger_0.95": {
+      "compactions": 2,
+      "billed_input_tokens": 3839250,
+      "facts_lost_expected": 4.08
+    }
+  }
+}
